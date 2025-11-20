@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APOLLO Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="w-full border-b sticky top-0 bg-white z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+
+      <!-- Logo -->
+      <img src="assets/icons/logo-header.svg" alt="Logo" class="h-10">
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex gap-8 font-medium">
+        <a href="#" class="hover:text-pink-500">Home</a>
+        <a href="#" class="hover:text-pink-500">Features</a>
+        <a href="#" class="hover:text-pink-500">How it works</a>
+      </nav>
+
+      <!-- Button Desktop -->
+      <button class="hidden md:block bg-pink-500 text-white px-5 py-2 rounded-lg hover:bg-pink-600">
+        Get Started
+      </button>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="md:hidden focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 8h16M4 16h16" />
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden px-6 py-4 flex flex-col gap-3 bg-white border-t">
+      <a href="#" class="hover:text-pink-500">Home</a>
+      <a href="#" class="hover:text-pink-500">Features</a>
+      <a href="#" class="hover:text-pink-500">How it works</a>
+
+      <button class="bg-pink-500 text-white px-5 py-2 rounded-lg mt-2 hover:bg-pink-600">
+        Get Started
+      </button>
+    </div>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="max-w-6xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- Text -->
+      <div>
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight text-pink-600">
+          Learn, Build, & Showcase<br>All in One Platform
+        </h1>
+
+        <p class="mt-4 text-gray-600 text-lg">
+          APOLLO adalah platform pembelajaran modern yang menggabungkan LMS,
+          manajemen proyek, dan portofolio dalam satu sistem terpadu. Tingkatkan
+          skill, kolaborasi, dan dokumentasi progres belajar kamu.
+        </p>
+
+        <div class="flex gap-4 mt-6">
+          <button class="bg-pink-500 text-white px-6 py-3 rounded-lg hover:bg-pink-600 flex items-center gap-3">
+            Get Started for Free
+            <img src="assets/images/RoketCTA.svg" class="h-6" alt="">
+          </button>
+
+          <button class="border border-pink-500 text-pink-600 px-6 py-3 rounded-lg hover:bg-pink-50">
+            Explore Features
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="flex justify-center">
+        <img src="assets/images/ilustation.svg" class="w-80 md:w-full" alt="">
+      </div>
+
+    </section>
+
+    <!-- WHAT YOU’LL GET SECTION -->
+    <section class="bg-pink-50 py-20">
+      <div class="max-w-6xl mx-auto px-4">
+
+        <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800">
+          What You'll Get With Apollo
+        </h2>
+
+        <p class="text-center text-gray-600 mt-2 max-w-2xl mx-auto">
+          Ekosistem lengkap yang dirancang untuk membantu kamu belajar lebih cepat,
+          membangun proyek nyata, dan menampilkan hasil kerja secara profesional.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-10 mt-12">
+
+          <!-- Feature 1 -->
+          <div class="p-6 bg-white border rounded-xl shadow-sm hover:shadow-md transition">
+            <img src="assets/icons/LMS icon.svg" class="h-12 mb-4" alt="">
+            <h3 class="text-xl font-semibold text-pink-600">Learning Management System</h3>
+            <p class="text-gray-600 mt-2">
+              Modul belajar interaktif, latihan, dan tracking progress untuk mempercepat proses belajar.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="p-6 bg-white border rounded-xl shadow-sm hover:shadow-md transition">
+            <img src="assets/icons/PM icon.svg" class="h-12 mb-4" alt="">
+            <h3 class="text-xl font-semibold text-pink-600">Project Management</h3>
+            <p class="text-gray-600 mt-2">
+              Kelola tugas, kolaborasi tim, dan pantau perkembangan proyek dengan mudah.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="p-6 bg-white border rounded-xl shadow-sm hover:shadow-md transition">
+            <img src="assets/icons/Port icon.svg" class="h-12 mb-4" alt="">
+            <h3 class="text-xl font-semibold text-pink-600">Portfolio Management</h3>
+            <p class="text-gray-600 mt-2">
+              Tampilkan hasil kerja terbaikmu dalam satu portofolio profesional.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-6xl mx-auto px-4 py-20">
+      <div class="bg-pink-100 p-10 md:p-14 rounded-2xl text-center">
+
+        <img src="assets/images/RoketCTA.svg" class="h-10 mx-auto mb-4" alt="">
+
+        <h2 class="text-3xl font-bold mb-2">Ready to Launch Your Journey?</h2>
+
+        <p class="text-gray-600 max-w-2xl mx-auto mb-6">
+          Mulai perjalananmu bersama Apollo hari ini. Belajar lebih cepat, bangun proyek nyata,
+          dan tunjukkan portofoliomu kepada dunia.
+        </p>
+
+        <button class="bg-pink-500 text-white px-6 py-3 rounded-lg hover:bg-pink-600">
+          Get Started Free
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-pink-700 text-white py-14 mt-20">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+
+      <!-- LEFT -->
+      <div>
+        <img src="assets/icons/logo-footer.svg" class="h-12 mb-4" alt="Logo">
+
+        <p class="text-sm mb-6">
+          Advanced Programming and Online Learning Laboratory
+        </p>
+
+        <!-- Phone -->
+        <div class="flex items-center gap-3 mb-3">
+          <img src="assets/icons/Vector.png" class="h-5" alt="">
+          <span>+62 1234 5678 9101</span>
+        </div>
+
+        <!-- Email -->
+        <div class="flex items-center gap-3 mb-3">
+          <img src="assets/icons/material-symbols_mail-outline.svg" class="h-5" alt="">
+          <span>apollo@apollo.com</span>
+        </div>
+
+        <!-- Location -->
+        <div class="flex items-center gap-3">
+          <img src="assets/icons/tdesign_location.svg" class="h-5" alt="">
+          <span>Kampus 4 Universitas Ahmad Dahlan</span>
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="font-semibold mb-3">Quick Links</h3>
+        <ul class="space-y-2 text-gray-200">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#" class="hover:text-white">Features</a></li>
+          <li><a href="#" class="hover:text-white">How it works</a></li>
+        </ul>
+      </div>
+
+      <!-- RESOURCES -->
+      <div>
+        <h3 class="font-semibold mb-3">Resources</h3>
+        <ul class="space-y-2 text-gray-200">
+          <li><a href="#" class="hover:text-white">Support</a></li>
+          <li><a href="#" class="hover:text-white">Privacy policy</a></li>
+          <li><a href="#" class="hover:text-white">Terms of use</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 mt-10">
+      <hr class="border-gray-300 mb-6">
+      <p class="text-center text-sm">
+        ©2025 APOLLO – All rights reserved
+      </p>
+    </div>
+  </footer>
+
+  <!-- HAMBURGER SCRIPT -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    hamburger.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>
